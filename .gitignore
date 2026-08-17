@@ -10,3 +10,15 @@ Thumbs.db
 .DS_Store
 *.bak
 *.swp
+
+# secrets -- never commit api keys / pixellab secret
+.env
+.env.*
+*.secret
+
+# generated pixel-art scratch output
+tools/pixellab/out/
+
+# python
+__pycache__/
+*.pyc
